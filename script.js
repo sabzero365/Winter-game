@@ -795,12 +795,6 @@ async function loadAllGames() {
         console.log('✅ Загружено игр:', allGames.length);
         applyFilters();
         
-        if (searchText) {
-    filtered = filtered.filter(g => 
-        g.title.toLowerCase().includes(searchText) ||
-        g.genre.toLowerCase().includes(searchText)
-    );
-}
 
     } catch (error) {
         console.error('❌ Ошибка загрузки:', error);
@@ -815,10 +809,12 @@ function applyFilters() {
     
     let filtered = [...allGames];
     
-    // Поиск по названию
     if (searchText) {
-        filtered = filtered.filter(g => g.title.toLowerCase().includes(searchText));
-    }
+    filtered = filtered.filter(g => 
+        g.title.toLowerCase().includes(searchText) ||
+        g.genre.toLowerCase().includes(searchText)
+    );
+}
     
     // Фильтр по жанру
     if (genreFilter) {
