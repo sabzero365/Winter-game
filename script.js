@@ -141,7 +141,7 @@ function renderGames(games) {
             <h3 class="game-title">${esc(game.title)}</h3>
             <p class="game-short">Жанр: ${esc(game.genre)}</p>
             ${date}
-            <p class="game-rating">⭐ Рейтинг: ${esc(game.rating)}/10</p>
+            <p class="game-rating">Рейтинг: ${esc(game.rating)}/10</p>
             <div class="card-actions">
                 <button class="edit-btn" data-id="${esc(game.id)}">✏️ Изменить</button>
                 <button class="delete-btn" data-id="${esc(game.id)}">🗑️ Удалить</button>
