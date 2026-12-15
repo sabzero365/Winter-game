@@ -143,8 +143,8 @@ function renderGames(games) {
             ${date}
             <p class="game-rating"> Рейтинг: ${esc(game.rating)}/10</p>
             <div class="card-actions">
-                <button class="edit-btn" data-id="${esc(game.id)}">✏️ Изменить</button>
-                <button class="delete-btn" data-id="${esc(game.id)}">🗑️ Удалить</button>
+                <button class="edit-btn" data-id="${esc(game.id)}"> Изменить</button>
+                <button class="delete-btn" data-id="${esc(game.id)}"> Удалить</button>
             </div>
         `;
 
